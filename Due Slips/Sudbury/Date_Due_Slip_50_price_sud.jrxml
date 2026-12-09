@@ -251,7 +251,7 @@
 					<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
 				</box>
 				<textElement textAlignment="Center" verticalAlignment="Middle">
-					<font size="15" isBold="true" isUnderline="false" pdfFontName="Helvetica"/>
+					<font fontName="SansSerif" size="15" isBold="true" isUnderline="false"/>
 				</textElement>
 				<text><![CDATA[ Date Due Receipt]]></text>
 			</staticText>
